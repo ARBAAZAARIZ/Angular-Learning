@@ -1,0 +1,20 @@
+<p>pipes works!</p>
+
+<h2>{{ name | uppercase}}</h2>
+
+<p>{{dt | date:"dd/mm/yyyy hh:mm:ss a"}}</p>
+
+<p>{{amt | currency:"INR"}}</p>
+
+<p>{{amt | currency:"USD"}}</p>
+
+<p>{{amt | currency:"EUR"}}</p>
+
+<h4>{{arrObj | json}}</h4>
+
+@for (item of arrObj; track $index) {
+    <h4 [style.color]="col" >{{item.name}} : {{item.city}} : {{item.type}}</h4>
+}
+
+
+

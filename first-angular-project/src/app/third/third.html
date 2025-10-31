@@ -1,0 +1,52 @@
+<p>third works!</p>
+
+<h2 *ngIf="value">HEllo Massstecch</h2>
+
+<input type="submit" (click)="value=!value">
+
+<table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Name</th>
+      <th scope="col">City</th>
+      <th scope="col">Type</th>
+      <th scope="col">Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- <tr *ngFor="let val of arrObj">
+      <th scope="row">{{val.name}}</th>
+      <td>{{val.city}}</td>
+      <td>{{val.type}}</td>
+      <td>None</td>
+    </tr> -->
+
+    @for (item of arrObj; track item) {
+        <tr>
+            <th scope="row">{{item.name}}</th>
+            <td>{{item.city}}</td>
+            <td>{{item.type}}</td>
+            <td>None</td>
+        </tr>
+    }
+    
+  </tbody>
+</table>
+
+<br><br>
+
+<input type="number" [(ngModel)]="num" placeholder="Enter a number" >
+
+@if (num%2==0) {
+    <h2>Even Number</h2>
+}
+@else {
+    <h2>Odd Number</h2>
+}
+@if (num>0) {
+    <h3>Positive Number</h3>
+}@else if (num==0) {
+    <h3>Number is Zero</h3>
+}@else {
+    <h3>Negative Number</h3>
+}

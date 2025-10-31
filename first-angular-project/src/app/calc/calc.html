@@ -1,0 +1,16 @@
+<p>calc works!</p>
+
+
+num1: <input type="number" style="margin-right: 10px;" [(ngModel)]="num1" (keyup)="calculate()"> 
+num2: <input type="number" style="margin-right: 10px;" [(ngModel)]="num2" (keyup)="calculate()">
+
+
+<select [(ngModel)]="operation" (change)="calculate()">
+<option value="add">Add</option>
+<option value="subtract">Subtract</option>
+<option value="multiply">Multiply</option>
+<option value="divide">Divide</option>
+
+</select>
+
+<h2 [style.color]="col">Result: {{result}}</h2>

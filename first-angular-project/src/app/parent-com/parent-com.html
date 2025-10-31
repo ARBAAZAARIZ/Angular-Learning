@@ -1,0 +1,8 @@
+<p>Parent Component</p>
+
+<input type="number" [(ngModel)]="data.num1" placeholder="Enter num1">
+<input type="number" [(ngModel)]="data.num2" placeholder="Enter num2">
+
+{{data.num1}}
+
+<app-child-com [childData]="data"></app-child-com>

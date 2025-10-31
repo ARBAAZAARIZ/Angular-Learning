@@ -1,0 +1,19 @@
+<h2 mat-dialog-title>Add Role</h2>
+
+<mat-dialog-content>
+    <form>
+        <mat-form-field appearance="fill" style="width:100% ;">
+            <mat-label>Role Name</mat-label>
+            <input matInput [(ngModel)]="roleName" name="roleName">
+        </mat-form-field>
+
+         <mat-form-field appearance="fill" style="width:100% ;">
+            <mat-label>Description</mat-label>
+            <input matInput [(ngModel)]="description" name="description">
+        </mat-form-field>
+    </form>
+    <mat-dialog-actions align="end">
+        <button mat-button mat-dialog-close>Cancle</button>
+        <button mat-button  (click)="save()">save</button>
+    </mat-dialog-actions>
+</mat-dialog-content>

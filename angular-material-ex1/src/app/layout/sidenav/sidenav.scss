@@ -1,0 +1,76 @@
+/* Full height layout */
+.full-height {
+  height: 100vh;
+}
+
+/* Main content area */
+.main-content {
+  padding: 10px;
+}
+
+/* Sidenav container */
+.custom-sidenav {
+  width: 220px;
+  min-width: 60px;
+  transition: width 0.3s ease;
+  background-color: #fff5f8;
+  overflow-x: hidden;
+}
+
+/* Collapsed state */ 
+.custom-sidenav:not(.mat-drawer-opened) {
+  width: 60px;
+}
+
+/* Main list items */
+.mat-list-item {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+/* Icon + label container */
+.mat-list-item .mat-icon,
+.mat-list-item span,
+.mat-list-item .mat-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Expand/collapse arrow */
+.expand-icon {
+  margin-left: auto;
+  align-self: center;
+}
+
+/* Sub-links container */
+.sub-links {
+  padding-left: 30px;
+}
+
+/* Sub-link items */
+.sub-links a {
+
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  text-decoration: none;
+}
+
+/* Sub-link icons */
+.sub-icon {
+  font-size: 18px;
+  color: #100113 !important; // lighter violet
+}
+
+
+
+/* Optional: active link highlight */
+.mat-list-item.active {
+  background-color: #4a148c;
+  border-left: 3px solid #ff80ab;
+}

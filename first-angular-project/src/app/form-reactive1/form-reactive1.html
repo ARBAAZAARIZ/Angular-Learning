@@ -1,0 +1,24 @@
+<p>form-reactive1 works!</p>
+
+
+<form [formGroup]="myform" (ngSubmit)="check(myform.value)">
+
+
+    {{myform.value | json}}
+
+    Name: <input type="text" formControlName="name" [class.is-invalid]="name.invalid && name?.touched" class="form-control">
+
+    <span *ngIf="name?.invalid && name?.touched">
+    <span class="text-danger" *ngIf="name?.hasError('required')" >Required </span>
+    <span class="text-danger" *ngIf="name?.hasError('minlength')"> Minimum length is 3 </span>
+    
+    </span>
+    <span class="text-danger" *ngIf="name?.hasError('pattern')"> Only Characters allowed</span>
+    
+
+    <br><br>
+    contact: <input type="text" formControlName="contact" [class.is-invalid]="contact?.invalid && contact?.touched" class="form-control">
+    <br><br>
+    <input type="submit">
+
+</form> 

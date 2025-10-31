@@ -1,0 +1,24 @@
+<p>form-template-driven1 works!</p>
+
+<form #myForm="ngForm" (ngSubmit)="checkData(myForm.value)">
+
+    <p>{{myForm.value | json}}</p>
+
+  <div class="mb-3">
+    <label for="name" class="form-label">Name</label>
+    <input type="text" class="form-control" id="name" name="name" ngModel #name="ngModel" required
+    [class.is-invalid]="name.invalid && name.touched" >
+    <span [class.d-none]="name.valid || name.untouched" class="text-danger"> This Fields is Required </span>
+    
+  </div>
+  <div class="mb-3">
+    <label for="email" class="form-label">email</label>
+    <input type="text" class="form-control" id="email"  name="email" ngModel #email="ngModel">
+    
+  </div>
+  <div class="mb-3">
+    <label for="contact" class="form-label">contact</label>
+    <input type="text" class="form-control" id="contact" name="contact" ngModel #contact="ngModel">   
+  </div>
+  <button type="submit" class="btn btn-success">Submit</button>
+</form>

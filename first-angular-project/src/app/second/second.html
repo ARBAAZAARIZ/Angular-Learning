@@ -1,0 +1,28 @@
+<p>second works!</p>
+
+<h2 [style.color]="col" > Single Style Bindining</h2>
+
+<p [style]="cols"> Mutiple Style Binding</p>
+
+<h2 [class]="sclass" > single class binding</h2>
+
+<h2 [class]="mclass"> multiple class binding </h2>
+
+<input type="text" placeholder="enter your name here...."  #name/>
+
+<input type="submit" value="show" (click)="fun(name.value)">
+<br><br>
+
+<span>{{data}}</span>
+
+<br><br>
+
+<input type="color" #col>
+<input type="submit" value="show" (click)="fun(col.value)">
+
+<h2 [style.color]="data" >MassTech Business Solutions</h2>
+
+
+
+
+
